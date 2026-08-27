@@ -1,0 +1,6 @@
+{
+  "name": "Heart Failure ML Risk Prediction System",
+  "description": "An explainable clinical risk prediction system powered by machine learning, SHAP explainability, EDA analytics, real-time risk assessment, and full engineering project documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
